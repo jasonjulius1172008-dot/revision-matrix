@@ -1,0 +1,6 @@
+{
+  "name": "Revision Flow Matrix Pro",
+  "description": "A futuristic JEE study dashboard using spaced repetition (Ebbinghaus Matrix), dynamic risk metering, mistake notebooks, and an AI-powered study goal planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

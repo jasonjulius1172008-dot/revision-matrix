@@ -1,0 +1,22 @@
+{
+  "short_name": "RevisionFlow",
+  "name": "Revision Flow Matrix Pro",
+  "description": "Futuristic Ebbinghaus study companion for JEE preparation.",
+  "icons": [
+    {
+      "src": "icon.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "icon-large.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#09090b",
+  "theme_color": "#6366f1",
+  "display": "standalone",
+  "orientation": "portrait"
+}
